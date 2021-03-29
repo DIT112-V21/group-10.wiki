@@ -1,4 +1,4 @@
-# [Basic User Interface](https://github.com/DIT112-V21/group-10/milestone/2)
+# [Milestone](https://github.com/DIT112-V21/group-10/milestone/2)
 
 ## Functional Requirements:
 
