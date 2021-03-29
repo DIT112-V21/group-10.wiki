@@ -1,4 +1,4 @@
-# [Avoid obstacles](https://github.com/DIT112-V21/group-10/milestone/1)
+# [Milestone](https://github.com/DIT112-V21/group-10/milestone/1)
 
 ## Functional Requirements:
 
