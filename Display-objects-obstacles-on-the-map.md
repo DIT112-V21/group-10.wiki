@@ -1,4 +1,4 @@
-# [Display object obstacles on the map](https://github.com/DIT112-V21/group-10/milestone/3)
+# [Milestone](https://github.com/DIT112-V21/group-10/milestone/3)
 
 ## Functional Requirements
 
