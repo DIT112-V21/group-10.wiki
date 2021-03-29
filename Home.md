@@ -1,5 +1,9 @@
 # Welcome to the group-10 wiki!
 
+**Quicklinks**
+
+* [Milestones](https://github.com/DIT112-V21/group-10/milestones)
+
 ## Features
 
 ### [Milestone 1 - Avoid obstacles ](https://github.com/DIT112-V21/group-10/milestone/1)
@@ -39,3 +43,5 @@ Advanced UI to control the vehicle manually/remotely.
 The vehicle will able to move in the terrain by itself and make a map.
 
 * [Requirements](https://github.com/DIT112-V21/group-10/wiki/Self-driving-auto-pilot)
+
+***
