@@ -1,4 +1,4 @@
-# [Milestone](https://github.com/DIT112-V21/group-10/milestone/4)
+**Milestone page can be found [here.](https://github.com/DIT112-V21/group-10/milestone/4)**
 
 ## Functional Requirements
 
