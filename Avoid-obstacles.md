@@ -9,3 +9,4 @@
 
 * GeoBot can detect obstacles with the help of its frontal ultrasonic sensor. 
 * If it detects an obstacle at 300 range it will turn left.
+* This mode is always enabled at the moment
