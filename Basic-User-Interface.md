@@ -4,3 +4,8 @@
 
 1. User has access to a basic interface. 
 2. The interface should allow the vehicle to connect to the UI and exchange commands.
+
+
+## How it works:
+* The main screen consists of 4 buttons leading to sub-pages. Manual, Autopilot, My Maps, and Help.
+* There is no functionality in the sub-pages
