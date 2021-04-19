@@ -10,3 +10,4 @@
 * The main screen consists of 4 buttons leading to sub-pages. Manual, Autopilot, My Maps, and Help.
 * There is no functionality in the sub-pages
 * The Android app supports android phones from Android Lollipop version 5.0 and upwards.
+* Only portrait mode is supported at the moment
