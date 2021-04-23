@@ -9,7 +9,7 @@
 ## Functional Requirements
 
 1. User has access to a basic android app. 
-2. The interface should allow the vehicle to connect to the UI and exchange commands.
+2. The app shall have an interface that should allow the vehicle to connect to the GeoBot and exchange commands.
 
 ## User Stories
 
