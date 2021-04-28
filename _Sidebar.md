@@ -2,6 +2,6 @@
 - [Milestone details](https://github.com/DIT112-V21/group-10/milestones)
   - [Avoid obstacles](https://github.com/DIT112-V21/group-10/wiki/Avoid-obstacles)
   - [Basic Android App](https://github.com/DIT112-V21/group-10/wiki/Basic-Android-app)
-  - [Display objects obstacles on the map](https://github.com/DIT112-V21/group-10/wiki/Display-objects-obstacles-on-the-map)
+  - [Object Recognition of car](https://github.com/DIT112-V21/group-10/wiki/Object-Recognition-of-car)
   - [Advanced Android App](https://github.com/DIT112-V21/group-10/wiki/Advanced-Android-app)
   - [Self-driving auto pilot](https://github.com/DIT112-V21/group-10/wiki/Self-driving-auto-pilot)
