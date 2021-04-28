@@ -1,4 +1,4 @@
-# GeoBot Wiki
+# Tank Wiki
 
 ## Features
 
