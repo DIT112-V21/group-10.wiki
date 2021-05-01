@@ -1,7 +1,8 @@
 **Milestone page can be found [here.](https://github.com/DIT112-V21/group-10/milestone/2)**
 
 ## How it works
-* The main screen consists of 4 buttons leading to sub-pages. Manual, Autopilot, My Maps, and Help.
+
+* The main screen consists of 3 buttons leading to sub-pages. Manual, Autopilot, and Help.
 * There is no functionality in the sub-pages
 * The Android app supports android phones from Android Lollipop version 5.0 and upwards.
 * Only portrait mode is supported at the moment
@@ -9,7 +10,7 @@
 ## Functional Requirements
 
 1. User has access to a basic android app. 
-2. The app shall have an interface that should allow the vehicle to connect to the GeoBot and exchange commands.
+2. The app shall have an interface that should allow the vehicle to connect to the car and exchange commands.
 
 ## User Stories
 
