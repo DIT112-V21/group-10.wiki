@@ -3,7 +3,7 @@
 ## Functional Requirements
 
 1. The interface should allow the user to manually/remotely move the car in all directions.
-2. The interface should allow the user to see the complete map with dots of different sizes representing the obstacles in the SMCE “world”.
+2. The interface should allow the user to see detected cars through the video stream.
 
 ## Non-functional Requirements
 
