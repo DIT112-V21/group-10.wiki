@@ -2,4 +2,4 @@
 
 ## Functional Requirements
 
-1. Cars are be able to be detected if they are in view of the user driven car.
+1. Other vars are be able to be detected if they are in view of the user driven car.
