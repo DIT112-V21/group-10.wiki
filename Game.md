@@ -2,7 +2,8 @@
 
 ## How it works
 
-The user is able to play a game, where they crash into object to gain points within a certain time limit. The more destruction, the better.
+* The user is able to play a game, where they crash into object to gain points within a certain time limit.
+* The more destruction, the better.
 
 ## Functional Requirements
 
