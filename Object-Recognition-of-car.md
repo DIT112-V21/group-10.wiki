@@ -1,8 +1,12 @@
 **Milestone page can be found [here.](https://github.com/DIT112-V21/group-10/milestone/3)**
 
+## How it works
+
+* To alert users to their surroundings, other cars will be marked through the stream in the app.
+
 ## Functional Requirements
 
-1. Other cars are be able to be detected if they are in view of the user driven car.
+1. Other cars are detected if they are in view of the user driven car.
 
 ## User Stories
 
