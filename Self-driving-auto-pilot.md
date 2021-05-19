@@ -2,4 +2,5 @@
 
 ## Functional Requirements 
 
-1. The car will automatically drive into obstacles.
+1. The car will automatically drive.
+2. The car will avoid obstacles.
