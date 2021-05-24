@@ -3,9 +3,13 @@
 ## Functional Requirements
 
 1. The interface should allow the user to manually/remotely move the car in all directions.
-2. The interface should allow the user to see detected cars through the video stream.
 
 ## Non-functional Requirements
 
 1. The user interface should be coherent and easy to use/understand.
 2. Connectivity between devices should happen with minimal effort or issues.
+
+## User Stories
+
+1. [Improve UI](https://github.com/DIT112-V21/group-10/issues/54)
+2. [Replace joystick](https://github.com/DIT112-V21/group-10/issues/77)
