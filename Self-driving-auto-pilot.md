@@ -4,3 +4,8 @@
 
 1. The car will automatically drive.
 2. The car will avoid obstacles.
+
+## User Stories
+
+1. [Auto driving](https://github.com/DIT112-V21/group-10/issues/93)
+2. [Improve movement](https://github.com/DIT112-V21/group-10/issues/75)
