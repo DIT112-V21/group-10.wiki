@@ -10,3 +10,10 @@
 1. User can gain points by crashing into objects.
 2. User can view their current score.
 3. User can win or lose the game
+
+## User Stories
+
+1. [Scoring](https://github.com/DIT112-V21/group-10/issues/66)
+2. [Win/lose animation](https://github.com/DIT112-V21/group-10/issues/78)
+3. [Speed control](https://github.com/DIT112-V21/group-10/issues/91)
+4. [Timer](https://github.com/DIT112-V21/group-10/issues/79)
