@@ -2,7 +2,7 @@
 
 ## How it works
 
-* To alert users to their surroundings, other cars will be marked through the stream in the app.
+* To alert users to their surroundings, other cars are marked through the stream in the app, using OpenCV.
 
 ## Functional Requirements
 
