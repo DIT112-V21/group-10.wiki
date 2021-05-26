@@ -1,5 +1,10 @@
 **Milestone page can be found [here.](https://github.com/DIT112-V21/group-10/milestone/5)**
 
+## How it works
+
+* Cars will automatically start driving, avoiding all obstacles in the emulator.
+* This sketch should be ran along side the smartcar sketch, so that the user can crash into them for fun.
+
 ## Functional Requirements 
 
 1. The car will automatically drive.
