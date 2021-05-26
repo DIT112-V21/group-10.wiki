@@ -1,5 +1,9 @@
 **Milestone page can be found [here.](https://github.com/DIT112-V21/group-10/milestone/4)**
 
+## How it works
+
+* TODO 
+
 ## Functional Requirements
 
 1. The interface should allow the user to manually/remotely move the car in all directions.
