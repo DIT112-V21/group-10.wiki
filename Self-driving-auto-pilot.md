@@ -2,7 +2,7 @@
 
 ## How it works
 
-* Cars will automatically start driving, avoiding all obstacles in the emulator.
+* Cars will automatically start driving, avoiding all obstacles.
 * This sketch should be ran along side the smartcar sketch, so that the user can crash into them for fun.
 
 ## Functional Requirements 
