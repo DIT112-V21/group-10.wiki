@@ -15,7 +15,7 @@
 ## User Stories
 
 1. [Initial UI](https://github.com/DIT112-V21/group-10/issues/14)
-2. [Auto/self driving are changable](https://github.com/DIT112-V21/group-10/issues/20)
+2. [Users can change between Manual and Auto driving](https://github.com/DIT112-V21/group-10/issues/20)
 3. [UI is connected to smartcar at startup](https://github.com/DIT112-V21/group-10/issues/16)
 4. [User manual](https://github.com/DIT112-V21/group-10/issues/19)
 5. [UI controlled movements](https://github.com/DIT112-V21/group-10/issues/18)
