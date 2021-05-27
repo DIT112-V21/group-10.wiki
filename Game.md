@@ -17,3 +17,4 @@
 2. [Win/lose animation](https://github.com/DIT112-V21/group-10/issues/78)
 3. [Speed control](https://github.com/DIT112-V21/group-10/issues/91)
 4. [Timer](https://github.com/DIT112-V21/group-10/issues/79)
+5. [Joystick sound effects](https://github.com/DIT112-V21/group-10/issues/86)
