@@ -16,4 +16,6 @@
 ## User Stories
 
 1. [Improve UI](https://github.com/DIT112-V21/group-10/issues/54)
-2. [Replace joystick](https://github.com/DIT112-V21/group-10/issues/77)
+2. [Improve performance of joystick](https://github.com/DIT112-V21/group-10/issues/47)
+3. [Replace joystick](https://github.com/DIT112-V21/group-10/issues/77)
+3. [Intro Screen](https://github.com/DIT112-V21/group-10/issues/76)
