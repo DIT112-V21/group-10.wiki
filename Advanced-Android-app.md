@@ -2,7 +2,8 @@
 
 ## How it works
 
-* TODO 
+* The android application UI is improved, and allows for better control of the car using a joystick.
+* The main screen now features a video of the car in action, with a button leading to the game.
 
 ## Functional Requirements
 
