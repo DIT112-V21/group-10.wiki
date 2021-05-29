@@ -9,7 +9,7 @@
 
 1. User can gain points by crashing into objects.
 2. User can view their current score.
-3. User can win or lose the game
+3. User can win or lose the game.
 
 ## User Stories
 
