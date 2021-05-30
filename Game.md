@@ -19,3 +19,4 @@
 4. [Timer](https://github.com/DIT112-V21/group-10/issues/79)
 5. [Joystick sound effects](https://github.com/DIT112-V21/group-10/issues/86)
 6. [Win/lose sound effects](https://github.com/DIT112-V21/group-10/issues/103)
+7. [Change broker](https://github.com/DIT112-V21/group-10/issues/98)
